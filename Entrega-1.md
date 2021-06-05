@@ -1,4 +1,4 @@
-<img src="https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/entregas/casos_de_uso_E1.jpg" width="300"/>
+<img src="https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/entregas/casos_de_uso_E1.jpg" width="500"/>
 
 
 
