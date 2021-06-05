@@ -76,4 +76,4 @@ El usuario tiene instalada la extensión de metamask, está logueado y en la pan
 
 
 **Post-condición**
-* El *Usuario externo* pasa a tener un rol ahora de *Contribuyente*. 
+* El **Usuario externo** pasa a tener un rol ahora de **Contribuyente**. 
