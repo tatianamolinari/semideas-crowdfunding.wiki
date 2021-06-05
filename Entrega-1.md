@@ -25,7 +25,7 @@ Es el usuario que ha creado la campaña.
 **Objetivo**\
 Visualizar los datos principales de una campaña pre existente.
 
-**Actores**\
+**Actores**
 * Usuario externo
 * Contribuyente
 * Owner
@@ -33,31 +33,31 @@ Visualizar los datos principales de una campaña pre existente.
 **Pre-condición**\
 El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
 
-**Flujo Principal**\
+**Flujo Principal**
 1. El usuario entra en la pagina principal de la página y espera el tiempo de carga de datos.
 * Si el usuario no seleccionó la red correcta en metamask se ejecuta el flujo de excepción **E1**.
 2. El usuario visualiza los datos principales de la campaña y puede acceder al menú lateral de navegación.
 * Sólo si el usuario es un **Usuario Externo** puede visualizar el botón para contribuir con la campaña.
 
-**Flujos de excepción**\
-\
+**Flujos de excepción**
+
 **E1: el usuario no seleccionó la red correcta en metamask**\
 1. El sistema muestra un error en el que informa que debe elegir la red correcta y des habilita la navegación de la página.
 2. El usuario selecciona la red correcta en metamask y refresca la página. 
 3. El flujo de ejecución sigue por el punto 2 del flujo principal.
 
 
-## Contr
+## Contribución
 **Objetivo**\
 Contribuir con una campaña.
 
-**Actores**\
+**Actores**
 * Usuario externo
 
 **Pre-condición**\
 El usuario tiene instalada la extensión de metamask, está logueado y en la pantalla de la visualización de la campaña.
 
-**Flujo Principal**\
+**Flujo Principal**
 1. El usuario hace click en el botón "Contribuir".
 2. El sistema muestra una modal con un input para agregar la contribución que desea hacer el usuario.
 * Si el usuario hace click en el botón "Cancelar" termina el caso del uso.
@@ -68,12 +68,12 @@ El usuario tiene instalada la extensión de metamask, está logueado y en la pan
 * Si el usuario acepta la transacción desde metamask se espera el minado del bloque.
 5. Una vez minado el bloque con la transacción la pantalla refresca los datos principales del contrato y desaparece el botón de contribución.
 
-**Flujos de excepción**\
-\
-**E1: el monto ingresado es menor al mínimo**\
+**Flujos de excepción**
+
+**E1: el monto ingresado es menor al mínimo**
 1. El sistema muestra una ventana con error en el que informa que debe ingresar un monto mayor al mínimo.
 2. El usuario selecciona "Aceptar" y el flujo de ejecución sigue por el punto 2 del flujo principal.
 
 
-**Post-condición**\
+**Post-condición**
 * El *Usuario externo* pasa a tener un rol ahora de *Contribuyente*. 
