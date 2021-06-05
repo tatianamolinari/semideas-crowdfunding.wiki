@@ -10,7 +10,7 @@
 * Amarillo: Caso de uso modificado.
 * Blanco: Caso de uso existente.
 
-##**Roles**
+## **Roles**:\
 Existen 3 tipos de roles en el sistema: 
 * Usuario externo\
 Es el usuario que no creo la campaña actual y tampoco ha contribuido aún.
