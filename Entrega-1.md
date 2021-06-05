@@ -20,7 +20,7 @@ Es el usuario que ya ha contribuido en la campaña actual.
 Es el usuario que ha creado la campaña.
 
 # Casos de uso
-
+<br/>
 ## Ver campaña
 **Objetivo**\
 Visualizar los datos principales de una campaña pre existente.
@@ -38,7 +38,8 @@ El usuario tiene instalada la extensión de metamask y está logueado o se logue
 * Si el usuario no seleccionó la red correcta en metamask se ejecuta el flujo de excepción **E1**.
 2. El usuario visualiza los datos principales de la campaña y puede acceder al menú lateral de navegación.
 * Sólo si el usuario es un **Usuario Externo** puede visualizar el botón para contribuir con la campaña.
-
+<br/>
+<br/>
 **Flujos de excepción**
 
 **E1: el usuario no seleccionó la red correcta en metamask**\
