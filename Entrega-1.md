@@ -41,7 +41,7 @@ El usuario tiene instalada la extensión de metamask y está logueado o se logue
 
 **Flujos de excepción**
 
-**E1: el usuario no seleccionó la red correcta en metamask**\
+**E1: el usuario no seleccionó la red correcta en metamask**
 1. El sistema muestra un error en el que informa que debe elegir la red correcta y des habilita la navegación de la página.
 2. El usuario selecciona la red correcta en metamask y refresca la página. 
 3. El flujo de ejecución sigue por el punto 2 del flujo principal.
