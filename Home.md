@@ -2,7 +2,7 @@
 <br>
 El siguiente diagrama de arquitectura corresponde a la visualización de los datos principales de una campaña existente donde:
 
-* El componente **ConteinerInfo** conoce a los servicios **IPFSService** y **CampaignService** en los que delega la obtención de la información guardada en **_IPFS_** (título, descripción e imágenes) y de la información guardada en la _**blockchain de Ethereum**_ (owner, contribución mínima, contribuyentes, balance del contrato, status, etc).  
+* El componente **ContainerInfo** conoce a los servicios **IPFSService** y **CampaignService** en los que delega la obtención de la información guardada en **_IPFS_** (título, descripción e imágenes) y de la información guardada en la _**blockchain de Ethereum**_ (owner, contribución mínima, contribuyentes, balance del contrato, status, etc).  
 * El componente **DisplayContent** recibe los datos principales de la campaña existente y los muestra.
 * El componente **ContributeModal** recibe sólo la contribución mínima pedida en la campaña y sólo es renderizado si el usuario no es contribuyente en la campaña y tampoco es el owner.
 * El servicio **IPFSService** se conecta a un nodo de **_IPFS_** que provee **_Infura_** para obtener los datos anteriormente guardados.
