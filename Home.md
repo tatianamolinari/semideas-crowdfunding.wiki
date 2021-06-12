@@ -1,6 +1,5 @@
 # Diagrama de arquitectura
 <br>
-<br>
 El siguiente diagrama de arquitectura corresponde a la visualización de los datos principales de una campaña existente donde:
 
 * El componente **ConteinerInfo** conoce a los servicios **IPFSService** y **CampaignService** en los que delega la obtención de la información guardada en **_IPFS_** (título, descripción e imágenes) y de la información guardada en la _**blockchain de Ethereum**_ (owner, contribución mínima, contribuyentes, balance del contrato, status, etc).  
@@ -16,6 +15,6 @@ El siguiente diagrama de arquitectura corresponde a la visualización de los dat
 
 <br>
 <br>
-# Documentación de diferentes entregas
-
+<h1>Documentación de diferentes entregas</h1>
+<br>
 [Entrega 1](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-1) 
