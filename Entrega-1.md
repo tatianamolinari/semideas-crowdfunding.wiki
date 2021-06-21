@@ -7,8 +7,8 @@
 
 ## **Referencias**:
 * Verde: Nuevo caso de uso.
-* Amarillo: Caso de uso modificado.
-* Blanco: Caso de uso existente.
+* Naranaa: Caso de uso modificado.
+* Azul: Caso de uso existente.
 
 ## **Roles**:
 Existen 3 tipos de roles en el sistema: 
