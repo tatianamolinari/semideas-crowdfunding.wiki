@@ -7,7 +7,7 @@
 
 ## **Referencias**:
 * Verde: Nuevo caso de uso.
-* Naranaa: Caso de uso modificado.
+* Naranja: Caso de uso modificado.
 * Azul: Caso de uso existente.
 
 ## **Roles**:
