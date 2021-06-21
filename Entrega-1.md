@@ -23,7 +23,7 @@ Es el usuario que ha creado la campaña.
 
 ## Ver campaña
 **Objetivo**\
-Visualizar los datos principales de una campaña pre existente.
+Visualizar los datos principales de una campaña pre existente desde solidity y datos mock que son los que luego se visualizarían desde IPFs.
 
 **Actores**
 * Usuario externo
