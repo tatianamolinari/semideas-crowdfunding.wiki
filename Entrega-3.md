@@ -51,3 +51,95 @@ Activar campaña luego de que las contribuciones recibidas sean mayores o iguale
 * El status de la campaña pasa de ser "Creada" a "Activa" y ahora ningún **Usuario externo** podrá contribuir. 
 
 
+## Ver lista de avances
+**Objetivo**\
+Ver lista de avances de la campaña anteriormente creados por el Owner.
+
+**Actores**
+* Usuario externo
+* Contribuyente
+* Owner
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+
+**Flujo Principal**
+1. El usuario hace click en la opción "Avances" del menú lateral.
+2. El usuario visualiza la pantalla de avances:
+* Si no hay avances, el sistema muestra una leyenda explicando que aún no hay avances subido.
+* Si hay avances el usuario visualiza una lista de avances con foto, título, fecha y una parte de la descripción, ordenados de manera descendente por fecha y en la parte inferior el paginado de la lista si la cantidad total supera a 4 (cuatro) avances para que pueda visualizar el resto cambiando de página.
+
+
+## Ver detalle de un avance
+**Objetivo**\
+Ver detalle de un avance de la campaña anteriormente creado por el Owner.
+
+**Actores**
+* Usuario externo
+* Contribuyente
+* Owner
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+* El usuario está en la sección de avances de campaña.
+
+**Flujo Principal**
+1. El usuario hace click en el avance listado del que desea conocer los detalles.
+2. El usuario visualiza la pantalla de detalle de avance:
+* Título
+* Fecha
+* Descripción
+* Fotos del avance.
+* Botón para volver a la sección de avances de campaña.
+
+
+## Ver lista de pedidos de presupuesto
+**Objetivo**\
+Ver lista de pedidos de presupuesto de la campaña anteriormente creados por el Owner.
+
+**Actores**
+* Usuario externo
+* Contribuyente
+* Owner
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+
+**Flujo Principal**
+1. El usuario hace click en la opción "Pedidos de presupuesto" del menú lateral.
+2. El usuario visualiza la pantalla de pedidos:
+* Si no hay pedidos, el sistema muestra una leyenda explicando que aún no hay pedidos subidos.
+* Si hay pedidos el usuario visualiza una lista de pedidos con título, fecha y una parte de la descripción, ordenados de manera descendente por fecha y en la parte inferior el paginado de la lista si la cantidad total supera a 3 (tres) pedidos para que pueda visualizar el resto cambiando de página.
+
+
+## Ver detalle de un pedido de presupuesto
+**Objetivo**\
+Ver detalle de un pedido de presupuesto para la campaña anteriormente creado por el Owner.
+
+**Actores**
+* Usuario externo
+* Contribuyente
+* Owner
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+* El usuario está en la sección de pedidos de presupuesto de campaña.
+
+**Flujo Principal**
+1. El usuario hace click en el pedido de presupuesto listado del que desea conocer los detalles.
+2. El usuario visualiza la pantalla de detalle de pedido:
+* Título
+* Fecha
+* Descripción
+* Estado
+* Fondos a retirar
+* Destinatario
+* Cantidad de votos positivos
+* Cantidad de votos negativos
+* Botones para aprobar y desaprobar la propuesta sólo si
+* * Es es miembro
+* * Para la misma no venció el tiempo de votación 
+* * No fue votada por el mismo antes 
+* Botón para volver a la sección de pedidos de presupuesto de campaña.
+
+
