@@ -28,7 +28,7 @@ Activar campaña luego de que las contribuciones recibidas sean mayores o iguale
 **Actores**
 * Owner
 
-**Pre-condición**\
+**Pre-condición**
 * El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
 * Las contribuciones suman una cantidad mayor o igual al monto a recaudar especificado al crear la campaña.
 
@@ -38,7 +38,7 @@ Activar campaña luego de que las contribuciones recibidas sean mayores o iguale
 3. El browser abre la ventana de metamask para autorizar la transacción. 
 * Si el usuario cancela la transacción desde metamask se sigue por el flujo de excepción **E1**.
 * Si el usuario acepta la transacción desde metamask se espera el minado del bloque.
-4. Una vez minado el bloque con la transacción la pantalla refresca los datos principales del contrato y desaparece el botón para activar la campaña.
+4. Una vez minado el bloque con la transacción la pantalla refresca los datos principales del contrato y desaparece el botón para activar la campaña para el **Owner** y el que permite contribuir.
 
 **Flujos de excepción**
 
