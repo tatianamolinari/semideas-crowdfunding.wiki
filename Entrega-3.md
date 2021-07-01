@@ -134,12 +134,10 @@ Ver detalle de un pedido de presupuesto para la campaña anteriormente creado po
 * Estado
 * Fondos a retirar
 * Destinatario
+* Fecha de cierre de votación
 * Cantidad de votos positivos
 * Cantidad de votos negativos
-* Botones para aprobar y desaprobar la propuesta sólo si
-* * Es es miembro
-* * Para la misma no venció el tiempo de votación 
-* * No fue votada por el mismo antes 
+* Botones para aprobar y desaprobar la propuesta sólo si el usuario es **Contribuyente**, para el pedido misma no venció el tiempo de votación y no fue votada por el mismo antes. 
 * Botón para volver a la sección de pedidos de presupuesto de campaña.
 
 
