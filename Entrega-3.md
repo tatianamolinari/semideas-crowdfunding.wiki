@@ -137,9 +137,9 @@ Ver detalle de un pedido de presupuesto para la campaña anteriormente creado po
 * Cantidad de votos positivos
 * Cantidad de votos negativos
 * Botones para aprobar y desaprobar la propuesta sólo si
- * Es es miembro
- * Para la misma no venció el tiempo de votación 
- * No fue votada por el mismo antes 
+* * Es es miembro
+* * Para la misma no venció el tiempo de votación 
+* * No fue votada por el mismo antes 
 * Botón para volver a la sección de pedidos de presupuesto de campaña.
 
 
