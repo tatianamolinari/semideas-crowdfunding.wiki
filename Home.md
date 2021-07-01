@@ -17,6 +17,8 @@ El siguiente diagrama de arquitectura corresponde a la visualización de los dat
 <br>
 <h1>Documentación de diferentes entregas</h1>
 
-[Entrega 1](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-1) 
-[Entrega 2](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-2) 
-[Entrega 3](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-3) 
+<ul>
+<li> [Entrega 1](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-1) </li>
+<li> [Entrega 2](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-2) </li> 
+<li> [Entrega 3](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-3) </li>
+</ul>
