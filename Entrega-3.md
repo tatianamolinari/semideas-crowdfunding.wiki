@@ -44,7 +44,8 @@ Activar campaña luego de que las contribuciones recibidas sean mayores o iguale
 
 **E1: el usuario no acepta la transacción desde metamask**
 1. El sistema muestra un error en el que informa que para concluir la acción correctamente debe aceptar la acción desde metamask.
-2. Si el usuario desea activar la campaña el flujo de ejecución sigue por el punto 2 del flujo principal.
+2. El usuario hace click en "Aceptar" o cierra el mensaje.
+3. Si el usuario desea activar la campaña el flujo de ejecución sigue por el punto 2 del flujo principal.
 
 **Post-condición**
 * El status de la campaña pasa de ser "Creada" a "Activa" y ahora ningún **Usuario externo** podrá contribuir. 
