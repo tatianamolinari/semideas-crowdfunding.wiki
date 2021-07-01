@@ -73,6 +73,10 @@ El usuario tiene instalada la extensión de metamask, está logueado y en la pan
 **E1: el monto ingresado es menor al mínimo**
 1. El sistema muestra una ventana con error en el que informa que debe ingresar un monto mayor al mínimo.
 2. El usuario selecciona "Aceptar" y el flujo de ejecución sigue por el punto 2 del flujo principal.
+**E2: el usuario no acepta la transacción desde metamask**
+1. El sistema muestra un error en el que informa que para concluir la acción correctamente debe aceptar la acción desde metamask.
+2. El usuario hace click en "Aceptar" o cierra el mensaje.
+3. Si el usuario desea contribuir con la campaña el flujo de ejecución sigue por el punto 1 del flujo principal.
 
 
 **Post-condición**
