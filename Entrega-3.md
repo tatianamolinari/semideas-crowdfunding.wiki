@@ -137,7 +137,145 @@ Ver detalle de un pedido de presupuesto para la campaña anteriormente creado po
 * Fecha de cierre de votación
 * Cantidad de votos positivos
 * Cantidad de votos negativos
-* Botones para aprobar y desaprobar la propuesta sólo si el usuario es **Contribuyente**, para el pedido misma no venció el tiempo de votación y no fue votada por el mismo antes. 
+* Botones para aprobar y desaprobar la propuesta sólo si el usuario es **Contribuyente**, si no venció el tiempo de votación y no fue votada por el mismo usuario antes. 
+* Botón para cerrar la propuesta solo sí el usuario es **Contribuyente** o **Owner** y el periodo de votación terminó y aún no ha sido cerrada.
+* Botón para transferir los fondos si el usuario es el **Owner** y el pedido fue aprobado y cerrado anteriormente.
 * Botón para volver a la sección de pedidos de presupuesto de campaña.
+
+
+## Aprobar pedido de presupuesto
+**Objetivo**\
+ Aprobar un pedido de presupuesto anteriormente creado por el Owner.
+
+**Actores**
+* Contribuyente
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+* El usuario está visualizando el pedido de presupuesto que desea votar.
+* El usuario no ha votado anteriormente el mismo pedido de presupuesto.
+* Aún no ha terminado el tiempo de votación del pedido de presupuesto.
+
+**Flujo Principal**
+1. El usuario visualiza los datos del pedido de presupuesto.
+2. El usuario hacer click en el botón "Aprobar".
+3. El browser abre la ventana de metamask para autorizar la transacción. 
+* Si el usuario cancela la transacción desde metamask se sigue por el flujo de excepción **E1**.
+* Si el usuario acepta la transacción desde metamask se espera el minado del bloque.
+4. Una vez minado el bloque con la transacción la pantalla refresca los datos principales del pedido de presupuesto y se inhabilitan tanto el botón para aprobarlo como para desaprobarlo ya que el usuario lo ha votado.
+
+**Flujos de excepción**
+
+**E1: el usuario no acepta la transacción desde metamask**
+1. El sistema muestra un error en el que informa que para concluir la acción correctamente debe aceptar la acción desde metamask.
+2. El usuario hace click en "Aceptar" o cierra el mensaje.
+3. Si el usuario desea aprobar la pedido el flujo de ejecución sigue por el punto 2 del flujo principal.
+
+**Post-condición**
+* El pedido de presupuesto tiene un voto positivo más y el usuario ya no puede votar nuevamente ese pedido.
+* Se agrega a la vista en esa propuesta para ese usuario un label que indique ya votó ese pedido. 
+
+
+
+## Desprobar pedido de presupuesto
+**Objetivo**\
+ Desprobar un pedido de presupuesto anteriormente creado por el Owner.
+
+**Actores**
+* Contribuyente
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+* El usuario está visualizando el pedido de presupuesto que desea votar.
+* El usuario no ha votado anteriormente el mismo pedido de presupuesto.
+* Aún no ha terminado el tiempo de votación del pedido de presupuesto.
+
+**Flujo Principal**
+1. El usuario visualiza los datos del pedido de presupuesto.
+2. El usuario hacer click en el botón "Desaprobar".
+3. El browser abre la ventana de metamask para autorizar la transacción. 
+* Si el usuario cancela la transacción desde metamask se sigue por el flujo de excepción **E1**.
+* Si el usuario acepta la transacción desde metamask se espera el minado del bloque.
+4. Una vez minado el bloque con la transacción la pantalla refresca los datos principales del pedido de presupuesto y se inhabilitan tanto el botón para aprobarlo como para desaprobarlo ya que el usuario lo ha votado.
+
+**Flujos de excepción**
+
+**E1: el usuario no acepta la transacción desde metamask**
+1. El sistema muestra un error en el que informa que para concluir la acción correctamente debe aceptar la acción desde metamask.
+2. El usuario hace click en "Aceptar" o cierra el mensaje.
+3. Si el usuario desea desaprobar el pedido el flujo de ejecución sigue por el punto 2 del flujo principal.
+
+**Post-condición**
+* El pedido de presupuesto tiene un voto negativo más y el usuario ya no puede votar nuevamente ese pedido.
+* Se agrega a la vista en esa propuesta para ese usuario un label que indique ya votó ese pedido. 
+
+
+
+## Cerrar pedido de presupuesto
+**Objetivo**\
+ Cerrar un pedido de presupuesto anteriormente creado por el Owner para el que ya ha pasado el tiempo de votación.
+
+**Actores**
+* Contribuyente
+* Owner
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+* El usuario está visualizando el pedido de presupuesto que desea cerrar.
+* Ha finalizado el tiempo de votación del pedido de presupuesto.
+
+**Flujo Principal**
+1. El usuario visualiza los datos del pedido de presupuesto.
+2. El usuario hacer click en el botón "Cerrar Pedido".
+3. El browser abre la ventana de metamask para autorizar la transacción. 
+* Si el usuario cancela la transacción desde metamask se sigue por el flujo de excepción **E1**.
+* Si el usuario acepta la transacción desde metamask se espera el minado del bloque.
+4. Una vez minado el bloque con la transacción la pantalla refresca los datos principales del pedido de presupuesto y desaparece el botón para cerrar el pedido.
+
+**Flujos de excepción**
+
+**E1: el usuario no acepta la transacción desde metamask**
+1. El sistema muestra un error en el que informa que para concluir la acción correctamente debe aceptar la acción desde metamask.
+2. El usuario hace click en "Aceptar" o cierra el mensaje.
+3. Si el usuario desea cerrar el pedido el flujo de ejecución sigue por el punto 2 del flujo principal.
+
+**Post-condición**
+* El pedido de presupuesto está cerrado y ahora el estado es "Aprobado" sí sólo sí los votos postivos fueron mayores a los negativos. Caso contrario el estado es "Desaprobado".
+* Si el estado es "Aprobado" aparece el botón para transferir los fondos aprobados y puede verlo sólo el **Owner**.
+
+
+
+
+## Retirar fondos aprobados
+**Objetivo**\
+ Transferir los fondos un pedido de presupuesto anteriormente aprobado a la cuenta de destinatario.
+
+**Actores**
+* Owner
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+* El usuario está visualizando el pedido de presupuesto del que desea transferir los fondos.
+* El pedido de presupuesta ya está aprobado.
+
+**Flujo Principal**
+1. El usuario visualiza los datos del pedido de presupuesto.
+2. El usuario hacer click en el botón "Transferir fondos".
+3. El browser abre la ventana de metamask para autorizar la transacción. 
+* Si el usuario cancela la transacción desde metamask se sigue por el flujo de excepción **E1**.
+* Si el usuario acepta la transacción desde metamask se espera el minado del bloque.
+4. Una vez minado el bloque con la transacción la pantalla refresca los datos principales del pedido de presupuesto y de la campaña, también desaparece el botón para cerrar el pedido.
+
+**Flujos de excepción**
+
+**E1: el usuario no acepta la transacción desde metamask**
+1. El sistema muestra un error en el que informa que para concluir la acción correctamente debe aceptar la acción desde metamask.
+2. El usuario hace click en "Aceptar" o cierra el mensaje.
+3. Si el usuario desea transferir los fondos del pedido el flujo de ejecución sigue por el punto 2 del flujo principal.
+
+**Post-condición**
+* El pedido de presupuesto está en estado "Exitoso" y ahora sólo puede ser visualizado.
+* Los fondos fueron transferidos al destinatario del pedido.
+* En los datos de la campaña los fondos restantes bajan en la cantidad del valor del pedido.
 
 
