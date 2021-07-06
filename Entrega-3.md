@@ -1,7 +1,7 @@
 # Diagrama casos de uso
 
 
-<img src="https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/entregas/casos_de_uso_E3.jpg" width="600"/>
+<img src="https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/entregas/casos_de_uso_E3a.jpg" width="600"/>
 
 
 
