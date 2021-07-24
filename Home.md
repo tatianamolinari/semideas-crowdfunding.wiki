@@ -20,3 +20,4 @@ El siguiente diagrama de arquitectura corresponde a la visualización de los dat
 * [Entrega 1](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-1)
 * [Entrega 2](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-2) 
 * [Entrega 3](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-3)
+* [Entrega 4](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-4)
