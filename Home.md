@@ -11,7 +11,7 @@ El siguiente diagrama de arquitectura corresponde a la visualización de los dat
 <br>
 <br>
 
-<img src="https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/entregas/diagrama_de_arquitectura_v1.png" width="500"/>
+<img src="https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/entregas/diagrama_de_arquitectura_v2.png" width="500"/>
 
 <br>
 <br>
