@@ -211,3 +211,34 @@ Ver detalle de un pedido de cierre para la campaña anteriormente creados por el
 * Si además el autor fue el **Owner** el estado de la campaña cerrada es "Exitosa".
 * Si además el autor fue un **Contribuyente** el estado de la campaña cerrada es "Cerrada".
 
+
+## Retirar fondos restantes
+**Objetivo**\
+ Un contribuyente pueda retirar de los fondos que sobraron el proporcional que invirtió del total recaudado.
+
+**Actores**
+* Contribuyente
+
+**Pre-condición**
+* El usuario tiene instalada la extensión de metamask y está logueado o se loguea al abrirse el pop-up de metamask cuando carga la página.
+* La campaña está en estado "Cerrada" o "Exitosa".
+* El usuario está ubicado en sección de datos generales de una campaña.
+
+**Flujo Principal**
+1. El usuario hacer click en el botón "Retirar fondos".
+2. El browser abre la ventana de metamask para autorizar la transacción. 
+* Si el usuario cancela la transacción desde metamask se sigue por el flujo de excepción **E1**.
+* Si el usuario acepta la transacción desde metamask se espera el minado del bloque.
+3. Una vez minado el bloque con la transacción la pantalla refresca los datos principales del pedido de cierre mostrando la cantidad de fondos que quedan, desaparece el botón para retirar fondos y el usuario recibe la información de cuantos fondos fueron transferidos a su wallet.
+
+**Flujos de excepción**
+
+**E1: el usuario no acepta la transacción desde metamask**
+1. El sistema muestra un error en el que informa que para concluir la acción correctamente debe aceptar la acción desde metamask.
+2. El usuario hace click en "Aceptar" o cierra el mensaje.
+3. Si el usuario desea cerrar el pedido el flujo de ejecución sigue por el punto 2 del flujo principal.
+
+**Post-condición**
+* El usuario Contribuyente ya no puede hacer otras acciones sobre la campaña más que visualizar los datos.
+
+
