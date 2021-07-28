@@ -14,6 +14,8 @@
 `chmod 755 ganache-2.4.0-beta.0-linux-x86_64.AppImage`  
 3. Hacer doble click en la imagen para iniciar ganache.  
 
+![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/ganache_open.png)
+
 
 ## Metamask
 1. Agregar la extensión de [Metamask](https://metamask.io/) al browser que se va a utilizar para interactuar con la aplicación.
