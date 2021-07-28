@@ -47,5 +47,6 @@
 
 ## Levantar el servidor
 `cd semideas-crowdfunding/client`  
-`npm start`  
+`npm start`    
+  
 Por defecto se levanta en `http://localhost:3000`  
