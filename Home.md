@@ -1,4 +1,4 @@
-# Diagrama de arquitectura
+## Diagrama de arquitectura
 <br>
 El siguiente diagrama de arquitectura corresponde a la visualización de los datos principales de una campaña existente donde:
 
@@ -12,6 +12,11 @@ El siguiente diagrama de arquitectura corresponde a la visualización de los dat
 <br>
 
 <img src="https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/entregas/diagrama_de_arquitectura_v2.png" width="500"/>
+
+<br>
+<br>
+<h2>Set up del proyecto</h2>
+[Como levantar el proyecto local](* [Entrega 1](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-1))
 
 <br>
 <br>
