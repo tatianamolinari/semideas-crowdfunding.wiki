@@ -10,9 +10,9 @@
 
 ## Ganache
 1. Descargar la versión de ganache desde el [sitio oficial de truffle](https://www.trufflesuite.com/ganache)
-2. Darle permisos de ejecución
-`chmod 755 ganache-2.4.0-beta.0-linux-x86_64.AppImage`
-3. Hacer doble click en la imagen para iniciar ganache.
+2. Darle permisos de ejecución  
+`chmod 755 ganache-2.4.0-beta.0-linux-x86_64.AppImage`  
+3. Hacer doble click en la imagen para iniciar ganache.  
 
 
 ## Metamask
@@ -25,27 +25,27 @@
 `git clone https://github.com/tatianamolinari/semideas-crowdfunding.git`
 
 ## Deploy
-`cd semideas-crowdfunding`
+`cd semideas-crowdfunding`  
 `npx truffle deploy`
 
 ## Correr test
 
 ### Test de contratos
-`cd semideas-crowdfunding`
+`cd semideas-crowdfunding`  
 `npx hardhat coverage`
 
 ### Test componentes de React
-`cd semideas-crowdfunding/client`
+`cd semideas-crowdfunding/client`  
 `npm run coverage`
 
 
 # Levantar aplicación
 
-## Crear campañas de prueba en diferentes estados:
-`cd semideas-crowdfunding`
-`npx truffle exec scripts/createCampaignsTruffle.js`
+## Crear campañas de prueba en diferentes estados
+`cd semideas-crowdfunding`  
+`npx truffle exec scripts/createCampaignsTruffle.js`  
 
 ## Levantar el servidor
-`cd semideas-crowdfunding/client`
-`npm start`
-Por defecto se levanta en `http://localhost:3000`
+`cd semideas-crowdfunding/client`  
+`npm start`  
+Por defecto se levanta en `http://localhost:3000`  
