@@ -9,7 +9,7 @@
 `npm install -g truffle`
 
 ## Ganache
-1. Descargar la versión de ganache desde el [sitio oficial de truffle](https://www.trufflesuite.com/ganache)
+1. Descargar la versión de ganache desde el [sitio oficial de truffle](https://www.trufflesuite.com/ganache).
 2. Darle permisos de ejecución  
 `chmod 755 ganache-2.4.0-beta.0-linux-x86_64.AppImage`  
 3. Hacer doble click en la imagen para iniciar ganache.  
@@ -17,8 +17,10 @@
 
 ## Metamask
 1. Agregar la extensión de [Metamask](https://metamask.io/) al browser que se va a utilizar para interactuar con la aplicación.
-2. Crear una wallet (siguiendo este[tutorial](https://www.youtube.com/watch?v=GNPz-Dv5BjM&t=120s&ab_channel=MetaMask)) para loguearse en el browser. 
-3. Importar cuentas desde ganache a metamask
+2. Crear una wallet (siguiendo este [tutorial](https://www.youtube.com/watch?v=GNPz-Dv5BjM&t=120s&ab_channel=MetaMask)) para loguearse en el browser. 
+3. Importar cuentas desde ganache a metamask:
+
+
 
 
 ## Bajar código
