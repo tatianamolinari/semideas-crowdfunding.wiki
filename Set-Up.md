@@ -20,6 +20,7 @@
 2. Crear una wallet (siguiendo este [tutorial](https://www.youtube.com/watch?v=GNPz-Dv5BjM&t=120s&ab_channel=MetaMask)) para loguearse en el browser. 
 4. Con ganache funcionado, [configurar la red correcta en metamask](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Configurar-red-en-metamask).
 3. Con la red configurada y seleccionada, [importar cuentas desde ganache a metamask](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Agregar-account-a-metamask).
+Las cuentas de ganache son las utilizadas en el script de creación de campañas de prueba. El owner de cada contrato siempre es la cuenta con index 0. Los contribuyentes son las siguientes siete cuentas. Por lo tanto, según que cuenta esté cargada y seleccionada en la wallet al levantar la aplicación habrá diferentes funcionalidades disponibles (si se utiliza otras cuentas se verá la aplicación como usuario externo).
 
 
 
