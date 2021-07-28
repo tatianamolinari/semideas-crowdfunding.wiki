@@ -16,6 +16,7 @@ El siguiente diagrama de arquitectura corresponde a la visualización de los dat
 <br>
 <br>
 <h2>Levantar el proyecto de forma local</h2>
+
 * [Set Up](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Set-Up)
 
 <br>
