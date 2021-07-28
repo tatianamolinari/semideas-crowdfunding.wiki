@@ -18,8 +18,8 @@
 ## Metamask
 1. Agregar la extensión de [Metamask](https://metamask.io/) al browser que se va a utilizar para interactuar con la aplicación.
 2. Crear una wallet (siguiendo este [tutorial](https://www.youtube.com/watch?v=GNPz-Dv5BjM&t=120s&ab_channel=MetaMask)) para loguearse en el browser. 
-4. Configurar la red correcta en metamask.
-3. Importar cuentas desde ganache a metamask
+4. Con ganache funcionado, [configurar la red correcta en metamask](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Configurar-red-en-metamask).
+3. Con la red configurada y seleccionada, [importar cuentas desde ganache a metamask](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Agregar-account-a-metamask).
 
 
 
