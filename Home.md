@@ -15,12 +15,12 @@ El siguiente diagrama de arquitectura corresponde a la visualización de los dat
 
 <br>
 <br>
-<h2>Set up del proyecto</h2>
-[Como levantar el proyecto local](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Set-Up)
+<h2>Levantar el proyecto de forma local</h2>
+* [Set Up](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Set-Up)
 
 <br>
 <br>
-<h1>Documentación de diferentes entregas</h1>
+<h2>Documentación de diferentes entregas</h2>
 
 * [Entrega 1](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-1)
 * [Entrega 2](https://github.com/tatianamolinari/semideas-crowdfunding/wiki/Entrega-2) 
