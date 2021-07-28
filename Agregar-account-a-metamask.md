@@ -18,10 +18,10 @@ Luego se cargará un form donde se debe pegar la clave privada anteriormente cop
 
 Una vez hecho esto la cuenta esta agregada. Para que este conectada al sitio y pueda hacer usada se debe hacer click en la leyenda "No conectada" que está en el margen superior izquierdo:
 
-![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/add_account6.png)
+![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/add_account5.png)
 
 Por último se debe confirmar la acción de conectar la cuenta al sitio:
 
-![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/add_account5.png)
+![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/add_account6.png)
 
 Una vez que hay cuentas agregadas a la wallet y están conectadas al sitio para cambiar entre ellas se puede simpliemente abrir la sección de cuentas y elegir la que se desea utilizar.
