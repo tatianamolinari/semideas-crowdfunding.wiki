@@ -14,11 +14,11 @@ Una vez hecho esto se debe abrir la wallet del browser de metamask y hacer click
 
 Luego se cargará un form donde se debe pegar la clave privada anteriormente copiada y hacer click en importar:
 
-![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/add_account3.png)
+![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/add_account4.png)
 
 Una vez hecho esto la cuenta esta agregada. Para que este conectada al sitio y pueda hacer usada se debe hacer click en la leyenda "No conectada" que está en el margen superior izquierdo:
 
-![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/add_account4.png)
+![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/add_account6.png)
 
 Por último se debe confirmar la acción de conectar la cuenta al sitio:
 
