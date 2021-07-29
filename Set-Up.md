@@ -57,7 +57,7 @@ Las cuentas de ganache son las utilizadas en el script de creación de campañas
 
 ## Crear campañas de prueba en diferentes estados
 `cd semideas-crowdfunding`  
-`npx truffle exec scripts/createCampaignsTruffle.js`  
+`npx truffle exec scripts/createCampaigns.js`  
 
 ## Levantar el servidor
 `cd semideas-crowdfunding/client`  
