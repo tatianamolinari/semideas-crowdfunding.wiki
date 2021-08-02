@@ -42,6 +42,13 @@ Las cuentas de ganache son las utilizadas en el script de creación de campañas
 `cd semideas-crowdfunding`  
 `npx truffle deploy`
 
+# Aplicación y test
+
+Tanto para correr los test del contrato como para levantar la aplicación local es necesario:
+
+* Que Ganache esté corriendo
+* En el archivo `truffle-config.js` que se encuentra en la raíz del proyecto, los valores del puerto, del host y de la network id de la red de development deben ser los mismos que los que figuran en la parte superior de Ganache (por defecto es son `7547`, `127.0.0.1` y `5777` respectivamente)
+
 ## Correr test
 
 ### Test de contratos
@@ -52,19 +59,15 @@ Las cuentas de ganache son las utilizadas en el script de creación de campañas
 `cd semideas-crowdfunding/client`  
 `npm run coverage`
 
+## Levantar aplicación
 
-# Levantar aplicación
+### Crear campañas de prueba en diferentes estados
+Es necesario crear las campañas de prueba en la red local ya que la blockchain es nuestro "blackend".  
 
-Para levantar la aplicación local es necesario crear campañas de prueba en la red. Para esto primero tenemos que asegurarnos los siguiente:
-
-* Que Ganache esté corriendo
-* En el archivo `truffle-config.js` que se encuentra en la raíz del proyecto, los valores del puerto, del host y de la network id de la red de development deben ser los mismos que los que figuran en la parte superior de Ganache (por defecto es son `7547`, `127.0.0.1` y `5777` respectivamente)
-
-## Crear campañas de prueba en diferentes estados
 `cd semideas-crowdfunding`  
 `npx truffle exec scripts/createCampaigns.js`  
 
-## Levantar el servidor
+### Levantar el servidor
 `cd semideas-crowdfunding/client`  
 `npm start`    
   
