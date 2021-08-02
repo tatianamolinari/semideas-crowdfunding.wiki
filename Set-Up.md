@@ -38,16 +38,16 @@ Las cuentas de ganache son las utilizadas en el script de creación de campañas
 `cd client`  
 `npm install`
 
-## Deploy
-`cd semideas-crowdfunding`  
-`npx truffle deploy`
-
 # Aplicación y test
 
 Tanto para correr los test del contrato como para levantar la aplicación local es necesario:
 
 * Que Ganache esté corriendo
 * En el archivo `truffle-config.js` que se encuentra en la raíz del proyecto, los valores del puerto, del host y de la network id de la red de development deben ser los mismos que los que figuran en la parte superior de Ganache (por defecto es son `7547`, `127.0.0.1` y `5777` respectivamente)
+
+## Deploy
+`cd semideas-crowdfunding`  
+`npx truffle deploy`
 
 ## Correr test
 
