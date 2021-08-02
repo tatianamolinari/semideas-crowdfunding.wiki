@@ -55,6 +55,11 @@ Las cuentas de ganache son las utilizadas en el script de creación de campañas
 
 # Levantar aplicación
 
+Para levantar la aplicación local es necesario crear campañas de prueba en la red. Para esto primero tenemos que asegurarnos los siguiente:
+
+* Que Ganache esté corriendo
+* En el archivo `truffle-config.js` que se encuentra en la raíz del proyecto, los valores del puerto, del host y de la network id de la red de development deben ser los mismos que los que figuran en la parte superior de Ganache (por defecto es son `7547`, `127.0.0.1` y `5777` respectivamente)
+
 ## Crear campañas de prueba en diferentes estados
 `cd semideas-crowdfunding`  
 `npx truffle exec scripts/createCampaigns.js`  
