@@ -1,7 +1,7 @@
 # Configurar red Rinkeby
 
 Para que se pueda conectar correctamente la wallet con la red Rinkeby donde está deployado el contrato es necesario seleccionar dicha red en metamask.  
-Para esto se debe entrar a la wallet y hacer click en la red seleccionada lo que desplegará un menú de opciones. Se debe elegir la opción "Red de pruea Rinkeby":
+Para esto se debe entrar a la wallet y hacer click en la red seleccionada lo que desplegará un menú de opciones. Se debe elegir la opción "Red de prueba Rinkeby":
 
 ![](https://github.com/tatianamolinari/semideas-crowdfunding/blob/main/documentation/otros/set_up/config_red_rinkeby.png)
 
